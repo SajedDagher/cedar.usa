@@ -21,5 +21,14 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     if (target) target.scrollIntoView({ behavior: 'smooth' });
   });
 });
+  window.addEventListener("scroll", function () {
+    const nav = document.querySelector(".hero-nav");
+    if (window.scrollY > window.innerHeight - 100) {
+      nav.classList.add("scrolled-nav");
+    } else {
+      nav.classList.remove("scrolled-nav");
+    }
+  });
+
 
   

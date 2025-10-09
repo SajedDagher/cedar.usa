@@ -12,36 +12,50 @@
 <body>
 
   <!-- (Page 1) -->
+<!-- HERO SECTION -->
 <section id="hero" class="hero-section">
+  <!-- Navbar -->
   <nav class="navbar navbar-expand-lg transparent-nav hero-nav">
     <div class="container">
-      <a class="navbar-brand d-flex align-items-center text-white" href="#">
-        <img src="/assets/IMG_0044-removebg-preview.png" alt="Cedar Express USA Logo" class="nav-logo me-2">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="/assets/IMG_0044-removebg-preview.png"
+             alt="Cedar Express USA Logo"
+             class="nav-logo me-2">
       </a>
-      <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-        <span class="navbar-toggler-icon"></span>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false"
+              aria-label="Toggle navigation">
+        <i class="bi bi-list text-white fs-2"></i>
       </button>
       <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-        <ul class="navbar-nav">
-          <li class="nav-item"><a href="#about" class="nav-link text-white">About Us</a></li>
-          <li class="nav-item"><a href="#services" class="nav-link text-white">Services</a></li>
-          <li class="nav-item"><a href="#why-choose" class="nav-link text-white">Why Us</a></li>
-          <li class="nav-item"><a href="#service-areas" class="nav-link text-white">Services Area</a></li>
-          <li class="nav-item"><a href="#how-it-works" class="nav-link text-white">How It Works</a></li>
-          <li class="nav-item"><a href="#safety" class="nav-link text-white">Safety</a></li>
-          <li class="nav-item"><a href="#affordable-shipping" class="nav-link text-white">Pricing</a></li>
-          <li class="nav-item"><a href="#contact" class="nav-link text-white">Contact Us</a></li>
+        <ul class="navbar-nav text-center">
+          <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
+          <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="#why-choose" class="nav-link">Why Us</a></li>
+          <li class="nav-item"><a href="#service-areas" class="nav-link">Services Area</a></li>
+          <li class="nav-item"><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li class="nav-item"><a href="#safety" class="nav-link">Safety</a></li>
+          <li class="nav-item"><a href="#affordable-shipping" class="nav-link">Pricing</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact Us</a></li>
         </ul>
       </div>
     </div>
   </nav>
-  <video autoplay muted loop playsinline class="bg-video">
-    <source src="/assets/VIDEO-2025-10-05-11-37-05.mp4" type="video/mp4">
+
+  <!-- Desktop video background -->
+  <video autoplay muted loop playsinline class="bg-video desktop-bg">
+    <source src="/assets/VIDEO-2025-10-05-11-37-05.mp4" type="video/mp4" />
   </video>
+
+  <!-- Mobile photo background -->
+  <div class="mobile-bg"></div>
+
+  <!-- Hero content -->
   <div class="hero-content text-center text-white">
     <h1 class="hero-title">Your Trusted Shipping Experts to Lebanon</h1>
     <p class="hero-text">
-      We ship from the USA, UK, Germany & France to Lebanon — fast, secure, and affordable.
+      We ship from the USA, UK, Germany & France to Lebanon — fast, secure & affordable.
     </p>
     <div class="hero-buttons">
       <a href="#services" class="btn btn-outline-light">Explore Services</a>
@@ -49,7 +63,6 @@
     </div>
   </div>
 </section>
-
 
 
   <!--  (Page 2) -->
@@ -84,46 +97,76 @@
         <h2 class="section-title">QUICK, SAFE, & AFFORDABLE SHIPPING</h2>
         <h5 class="section-subtitle mb-3">FROM USA, UK, GERMANY & FRANCE</h5>
         <h4 class="section-highlight mb-3">SEAMLESS INTERNATIONAL LOGISTICS</h4>
-        
         <p class="section-text">
           Cedar Express USA specializes in Lebanon-bound cargo from four major international hubs.
-          Our tailored shipping solutions combine decades of expertise with cutting-edge 
-          tracking technology, ensuring your packages arrive exactly when and where they should.
+          Our tailored shipping solutions combine decades of expertise with cutting-edge tracking
+          technology, ensuring your packages arrive exactly when and where they should.
         </p>
         <p class="section-text mb-5">
           Whether you're sending personal belongings, commercial goods, or time-sensitive
-          documents, we handle every shipment with meticulous attention to detail and 
-          unwavering commitment to excellence.
+          documents, we handle every shipment with meticulous attention to detail and unwavering
+          commitment to excellence.
         </p>
       </div>
       <div class="col-lg-6 text-center">
-        <img src="/assets/comp.png" alt="Shipping Services" class="img-fluid rounded shadow">
+        <div class="company-logos-grid">
+          <a href="https://www.amazon.com" target="_blank" class="company-box">
+            <img src="/assets/a.png" alt="Amazon" class="company-logo">
+          </a>
+          <a href="https://www.ebay.com" target="_blank" class="company-box">
+            <img src="/assets/e.png" alt="eBay" class="company-logo">
+          </a>
+          <a href="https://www.walmart.com" target="_blank" class="company-box">
+            <img src="/assets/w.png" alt="Walmart" class="company-logo">
+          </a>
+          <a href="https://www.nike.com" target="_blank" class="company-box">
+            <img src="/assets/n.png" alt="Nike" class="company-logo">
+          </a>
+          <a href="https://www.apple.com" target="_blank" class="company-box">
+            <img src="/assets/ap.png" alt="Apple" class="company-logo">
+          </a>
+          <a href="https://www.shein.com" target="_blank" class="company-box">
+            <img src="/assets/s.png" alt="Shein" class="company-logo">
+          </a>
+          <a href="https://www.adidas.com" target="_blank" class="company-box">
+            <img src="/assets/ad.png" alt="Adidas" class="company-logo">
+          </a>
+          <a href="https://www.bestbuy.com" target="_blank" class="company-box">
+            <img src="/assets/b.png" alt="BestBuy" class="company-logo">
+          </a>
+          <a href="https://www.temu.com" target="_blank" class="company-box">
+            <img src="/assets/t.png" alt="Temu" class="company-logo">
+          </a>
+        </div>
+        
       </div>
     </div>
     <div class="row g-4 mt-5 text-center">
       <div class="col-md-4">
         <div class="feature-box shadow-sm p-4 h-100 rounded">
-          <h5 class="feature-title"><i class="fa-solid fa-bolt"></i>LIGHTNING-FAST DELIVERY</h5>
+          <h5 class="feature-title"><i class="fa-solid fa-bolt"></i> LIGHTNING-FAST DELIVERY</h5>
           <p>Express options available for urgent shipments with priority handling.</p>
         </div>
       </div>
 
       <div class="col-md-4">
         <div class="feature-box shadow-sm p-4 h-100 rounded">
-          <h5 class="feature-title"><i class="fa-solid fa-shield-halved"></i>MAXIMUM SECURITY</h5>
+          <h5 class="feature-title"><i class="fa-solid fa-shield-halved"></i> MAXIMUM SECURITY</h5>
           <p>Advanced tracking and insurance protection for complete peace of mind.</p>
         </div>
       </div>
 
       <div class="col-md-4">
         <div class="feature-box shadow-sm p-4 h-100 rounded">
-          <h5 class="feature-title"><i class="fa-solid fa-tags"></i>BEST VALUE GUARANTEED</h5>
+          <h5 class="feature-title"><i class="fa-solid fa-tags"></i> BEST VALUE GUARANTEED</h5>
           <p>Competitive pricing without compromising on quality or reliability.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
+
+
 <!--  (Page 4) -->
 <section id="why-choose" class="why-choose-section py-5">
   <div class="container">
@@ -482,7 +525,7 @@
       <h5 class="contact-title"><i class="fa-solid fa-envelope me-2"></i> EMAIL SUPPORT</h5>
       <p>Send your questions anytime — we respond within 2 hours during business hours.</p>
       <p class="fw-bold mb-0">
-        <a href="mailto:info@cedarusa.com">info@cedarusa.com</a>
+        <a href="mailto:info@cedarusa.com">info@cedarexpressusa.com</a>
       </p>
     </div>
   </div>
