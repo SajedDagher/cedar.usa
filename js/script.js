@@ -29,6 +29,16 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       nav.classList.remove("scrolled-nav");
     }
   });
+  const logos = document.querySelectorAll('.company-logos-grid .company-box');
+  let currentIndex = 0;
+
+  function showNextLogo() {
+    logos.forEach((logo) => logo.classList.remove('active'));
+    logos[currentIndex].classList.add('active');
+    currentIndex = (currentIndex + 1) % logos.length;
+  }
+  showNextLogo();
+  setInterval(showNextLogo, 3000);
 
 
   
